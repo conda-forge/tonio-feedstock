@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.10.7"
+  version: "0.11.0"
 
 package:
   name: tonio
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/t/tonio/tonio-${{ version }}.tar.gz
-    sha256: 8ed39c9bafae9c2225469a3e2c47db5414f0b3d7274d23a3fbf3682e4202ee74
+    sha256: c86b2299d3231076470f6dd230918ba319b01c3ef83a7c66adc8876711488d57
 
 build:
   number: 0
